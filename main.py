@@ -1,3 +1,3 @@
 import glob,re
 f,=glob.glob('/input/*')
-print(sum(map(int,re.findall(r'took=(\d+)ms',open(f).read()))),file=open('/output'+f[6:-2]+'out','w'))
+print(sum(map(int,re.findall('took=(\d+)ms',open(f).read()))),file=open('/output'+f[6:-2]+'out','w'))
